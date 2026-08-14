@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "505317710887",
+    "firebase_url": "https://blooddonornetwork-d025e-default-rtdb.firebaseio.com",
+    "project_id": "blooddonornetwork-d025e",
+    "storage_bucket": "blooddonornetwork-d025e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:505317710887:android:1bb5d5b12347dcf3668202",
+        "android_client_info": {
+          "package_name": "com.example.blooddonornetwork"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "505317710887-56apv8mv1nlgevfutm8kfh6o256i067b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.blooddonornetwork",
+            "certificate_hash": "45d021bd28a97e34cd5a33299e725079e8c1fbe9"
+          }
+        },
+        {
+          "client_id": "505317710887-u47o92345rh2j61bbl932n1l9dhnbnsh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtMioASckxj9XSj7J4pukl_ikJinwLPP4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "505317710887-u47o92345rh2j61bbl932n1l9dhnbnsh.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

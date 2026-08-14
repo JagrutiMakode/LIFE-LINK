@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menulogout"
+        android:title="Logout"
+        android:icon="@drawable/logout_icon"
+        app:showAsAction="always"/>
+    <item
+        android:id="@+id/menumore"
+        android:icon="@drawable/menumore_icon"
+        android:title="More"
+        app:showAsAction="always">
+        <menu>
+            <item
+                android:id="@+id/myprofile"
+                android:icon="@drawable/person_icon"
+                app:showAsAction="never"
+                android:title="My Profile"/>
+            <item
+                android:id="@+id/finddonar"
+                android:icon="@drawable/find_icon"
+                app:showAsAction="never"
+                android:title="Find Donar"/>
+            <item
+                android:id="@+id/requestbllod"
+                android:icon="@drawable/requestdonar_icon"
+                app:showAsAction="never"
+                android:title="Request Blood"/>
+            <item
+                android:id="@+id/map"
+                android:icon="@drawable/icon_location"
+                android:title="Nearby Blood Banks"
+                app:showAsAction="never"/>
+            <item
+                android:id="@+id/settings"
+                android:icon="@drawable/ic_setting"
+                android:title="Settings"
+                app:showAsAction="never"/>
+
+            <item
+                android:id="@+id/menuLocalNotification"
+                android:icon="@android:drawable/ic_dialog_info"
+                android:title="Notification Local"
+                app:showAsAction="never" />
+
+            <item
+                android:id="@+id/aboutus"
+                android:icon="@android:drawable/ic_menu_info_details"
+                android:title="About Us"
+                app:showAsAction="never" />
+
+        </menu>
+    </item>
+</menu>

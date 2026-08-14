@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/normal"
+        android:title="Normal Map"
+        android:icon="@android:drawable/ic_menu_mapmode" />
+
+    <item
+        android:id="@+id/satellite"
+        android:title="Satellite Map"
+        android:icon="@android:drawable/ic_menu_gallery" />
+
+    <item
+        android:id="@+id/hybrid"
+        android:title="Hybrid Map"
+        android:icon="@android:drawable/ic_menu_compass" />
+
+    <item
+        android:id="@+id/terrain"
+        android:title="Terrain Map"
+        android:icon="@android:drawable/ic_menu_directions" />
+
+    <item
+        android:id="@+id/none"
+        android:title="None"
+        android:icon="@android:drawable/ic_menu_close_clear_cancel" />
+
+</menu>

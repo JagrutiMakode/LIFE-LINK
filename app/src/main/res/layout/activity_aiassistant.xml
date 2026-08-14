@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#080B12">
+
+    <LinearLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="LIFE-LINK AI"
+            android:textColor="#FFFFFF"
+            android:textSize="21sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="● Online"
+            android:textColor="#4CAF50"
+            android:textSize="13sp" />
+
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/chatScroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/header"
+        android:layout_above="@id/bottomArea"
+        android:fillViewport="true"
+        android:padding="18dp">
+
+        <LinearLayout
+            android:id="@+id/chatContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- AI Welcome -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:background="#151B27"
+                android:padding="16dp"
+                android:text="Hello! 👋&#10;I'm your LIFE-LINK AI Assistant.&#10;&#10;How can I help you?"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/bottomArea"
+        android:layout_width="match_parent"
+        android:layout_height="105dp"
+        android:layout_alignParentBottom="true"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/txtListening"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tap the microphone to speak"
+            android:textColor="#8F98A8"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/btnMic"
+            android:layout_width="62dp"
+            android:layout_height="62dp"
+            android:layout_marginTop="7dp"
+            android:background="#D91E36"
+            android:gravity="center"
+            android:text="🎙"
+            android:textColor="#FFFFFF"
+            android:textSize="27sp" />
+
+    </LinearLayout>
+
+</RelativeLayout>

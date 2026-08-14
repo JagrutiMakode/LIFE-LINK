@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Blood Donor Network</string>
+    <string name="app_title">LIFE-LINK</string>
+    <string name="app_subtitle">இரத்த தானம் செய்யுங்கள் • உயிர்களை காப்பாற்றுங்கள்</string>
+    <string name="hello_blank_fragment">ஹலோ பிளாங்க் ஃபிராக்மெண்ட்</string>
+    <string name="title_activity_my_location">என் இருப்பிடம்</string>
+
+
+    <string name="welcome_back">மீண்டும் வரவேற்கிறோம்</string>
+    <string name="enter_username">பயனர்பெயரை உள்ளிடவும்</string>
+    <string name="enter_password">கடவுச்சொல்லை உள்ளிடவும்</string>
+    <string name="forgot_password">கடவுச்சொல்லை மறந்துவிட்டீர்களா?</string>
+    <string name="login">உள்நுழைய</string>
+    <string name="or">அல்லது</string>
+    <string name="dont_have_account">கணக்கு இல்லையா?</string>
+    <string name="register_here">இங்கே பதிவு செய்யவும்</string>
+
+    <string name="become_blood_donor">இரத்த தானதாரராகுங்கள்</string>
+    <string name="full_name">முழுப்பெயர்</string>
+    <string name="email">மின்னஞ்சல்</string>
+    <string name="mobile_number">மொபைல் எண்</string>
+    <string name="blood_group">இரத்த வகை</string>
+    <string name="blood_group_example">எடுத்துக்காட்டு: A+, B+, O-</string>
+    <string name="city_location">நகரம் / இடம்</string>
+    <string name="password">கடவுச்சொல்</string>
+    <string name="register_as_donor">இரத்த தானதாரராக பதிவு செய்யவும்</string>
+
+    <string name="blood_logo">இரத்த சின்னம்</string>
+    <string name="blood_donor">இரத்த தானதாரர்</string>
+    <string name="tagline">இரத்த தானதாரர்களை தேவையுள்ளவர்களுடன் இணைக்கிறோம்</string>
+    <string name="about_us">எங்களைப் பற்றி</string>
+    <string name="our_mission">எங்கள் நோக்கம்</string>
+    <string name="mission_text">இரத்த தானதாரர்களை தேவையுள்ளவர்களுடன் இணைத்து அவசர காலங்களில் உயிர்களை காப்பாற்றுவது.</string>
+    <string name="developed_by">உருவாக்கியவர்</string>
+    <string name="developer_name">ஜாக்ருதி மகோடே</string>
+    <string name="contact_us">எங்களை தொடர்பு கொள்ளுங்கள்</string>
+    <string name="support_email">📧 மின்னஞ்சல்: support@blooddonor.com</string>
+    <string name="support_phone">📞 தொலைபேசி: +91 98765 43210</string>
+    <string name="website">🌐 இணையதளம்: www.blooddonor.com</string>
+    <string name="donate_blood_save_lives">இரத்த தானம் செய்யுங்கள், உயிர்களை காப்பாற்றுங்கள்</string>
+
+    <string name="themes">தீம்கள்</string>
+    <string name="language">மொழி</string>
+    <string name="share_app">செயலியை பகிரவும்</string>
+    <string name="rate_us">எங்களை மதிப்பிடுங்கள்</string>
+    <string name="privacy_policy">தனியுரிமைக் கொள்கை</string>
+
+    <string name="choose_theme">தீமை தேர்வு செய்யவும்</string>
+    <string name="light_theme">ஒளி தீம்</string>
+    <string name="dark_theme">இருள் தீம்</string>
+    <string name="system_default">கணினி இயல்புநிலை</string>
+
+    <string name="emergency_fragment">அவசர பிரிவு</string>
+    <string name="profile_fragment">சுயவிவர பிரிவு</string>
+    <string name="home_fragment">முகப்பு பிரிவு</string>
+
+    <string name="nearby_heroes">அருகிலுள்ள இரத்த தானதாரர்கள்</string>
+    <string name="find_donors_nearby">உங்களுக்கு அருகிலுள்ள இரத்த தானதாரர்களைக் கண்டறியுங்கள்</string>
+    <string name="donor_quote">ஒவ்வொரு துளி இரத்தமும் விலைமதிப்பற்றது. ஒவ்வொரு தானதாரரும் முக்கியமானவர்.</string>
+    <string name="search_donor_hint">தானதாரரின் பெயர் அல்லது இரத்த வகையைத் தேடுங்கள்</string>
+    <string name="find_by_blood_group">இரத்த வகையால் தேடுங்கள்</string>
+
+    <string name="blood_group_a_positive">A+</string>
+    <string name="blood_group_a_negative">A-</string>
+    <string name="blood_group_b_positive">B+</string>
+    <string name="blood_group_b_negative">B-</string>
+    <string name="blood_group_o_positive">O+</string>
+    <string name="blood_group_o_negative">O-</string>
+    <string name="blood_group_ab_positive">AB+</string>
+    <string name="blood_group_ab_negative">AB-</string>
+
+    <string name="available_donors_count">150</string>
+    <string name="available_donors">கிடைக்கும் இரத்த தானதாரர்கள்</string>
+    <string name="blood_groups_count">8</string>
+    <string name="blood_groups">இரத்த வகைகள்</string>
+
+    <string name="available">கிடைக்கிறது</string>
+    <string name="sample_donor_name">ராகுல் சர்மா</string>
+    <string name="sample_blood_group">O+ இரத்த வகை</string>
+    <string name="sample_city">நாக்பூர்</string>
+    <string name="call">அழை</string>
+    <string name="view">பார்க்க</string>
+
+    <string name="rate_emojis">😊 😃 😐 😕 😞</string>
+    <string name="rate_experience">உங்கள் அனுபவம் எப்படி இருந்தது?</string>
+    <string name="submit_rating">சமர்ப்பிக்கவும்</string>
+    <string name="rate_app">LIFE-LINK-ஐ மதிப்பிடுங்கள்</string>
+    <string name="rate_help">உங்கள் கருத்து மேலும் பல உயிர்களை காப்பாற்ற எங்களுக்கு உதவுகிறது ❤️</string>
+
+    <string name="english">ஆங்கிலம்</string>
+    <string name="hindi">இந்தி</string>
+    <string name="marathi">மராத்தி</string>
+    <string name="urdu">உருது</string>
+    <string name="gujarati">குஜராத்தி</string>
+    <string name="tamil">தமிழ்</string>
+
+    <string name="emergency_blood_request">அவசர இரத்த கோரிக்கை</string>
+    <string name="emergency_subtitle">அவசர நேரங்களில் உடனடியாக இரத்தம் கோருங்கள்.</string>
+    <string name="blood_group_label">இரத்த வகை</string>
+    <string name="hospital_name_hint">மருத்துவமனை பெயர்</string>
+    <string name="hospital_location_hint">மருத்துவமனை இடம்</string>
+    <string name="contact_number_hint">தொடர்பு எண்</string>
+    <string name="send_emergency_request">அவசர கோரிக்கையை அனுப்பவும்</string>
+
+    <string name="emergency_helpline">அவசர உதவி எண்</string>
+    <string name="ambulance_number">📞 ஆம்புலன்ஸ் : 108</string>
+    <string name="blood_bank_number">🚑 இரத்த வங்கி : 104</string>
+
+</resources>

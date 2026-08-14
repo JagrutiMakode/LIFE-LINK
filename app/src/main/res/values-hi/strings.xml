@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <resources>
+
+        <string name="app_name">ब्लड डोनर नेटवर्क</string>
+        <string name="hello_blank_fragment">हैलो ब्लैंक फ्रैगमेंट</string>
+        <string name="title_activity_my_location">माय लोकेशन</string>
+
+
+        <string name="app_title">LIFE-LINK</string>
+        <string name="app_subtitle">रक्तदान करें • जीवन बचाएँ</string>
+
+        <string name="welcome_back">वापसी पर स्वागत है</string>
+        <string name="enter_username">उपयोगकर्ता नाम दर्ज करें</string>
+        <string name="enter_password">पासवर्ड दर्ज करें</string>
+        <string name="forgot_password">पासवर्ड भूल गए?</string>
+        <string name="login">लॉगिन</string>
+        <string name="or">या</string>
+        <string name="dont_have_account">क्या आपका खाता नहीं है?</string>
+        <string name="register_here">यहाँ पंजीकरण करें</string>
+
+        <string name="become_blood_donor">रक्तदाता बनें</string>
+        <string name="full_name">पूरा नाम</string>
+        <string name="email">ईमेल</string>
+        <string name="mobile_number">मोबाइल नंबर</string>
+        <string name="blood_group">रक्त समूह</string>
+        <string name="blood_group_example">उदाहरण: A+, B+, O-</string>
+        <string name="city_location">शहर / स्थान</string>
+        <string name="password">पासवर्ड</string>
+        <string name="register_as_donor">रक्तदाता के रूप में पंजीकरण करें</string>
+
+        <string name="blood_logo">ब्लड लोगो</string>
+        <string name="blood_donor">रक्तदाता</string>
+        <string name="tagline">रक्तदाताओं को ज़रूरतमंदों से जोड़ना</string>
+        <string name="about_us">हमारे बारे में</string>
+        <string name="our_mission">हमारा उद्देश्य</string>
+        <string name="mission_text">रक्तदाताओं को ज़रूरतमंद लोगों से जोड़ना और आपातकालीन स्थिति में जीवन बचाना।</string>
+        <string name="developed_by">द्वारा विकसित</string>
+        <string name="developer_name">जागृति मकोड़े</string>
+        <string name="contact_us">संपर्क करें</string>
+        <string name="support_email">📧 ईमेल: support@blooddonor.com</string>
+        <string name="support_phone">📞 फोन: +91 98765 43210</string>
+        <string name="website">🌐 वेबसाइट: www.blooddonor.com</string>
+        <string name="donate_blood_save_lives">रक्तदान करें, जीवन बचाएँ</string>
+
+        <string name="themes">थीम</string>
+        <string name="language">भाषा</string>
+        <string name="share_app">ऐप साझा करें</string>
+        <string name="rate_us">हमें रेट करें</string>
+        <string name="privacy_policy">गोपनीयता नीति</string>
+
+        <string name="choose_theme">थीम चुनें</string>
+        <string name="light_theme">हल्की थीम</string>
+        <string name="dark_theme">गहरी थीम</string>
+        <string name="system_default">सिस्टम डिफ़ॉल्ट</string>
+
+        <string name="emergency_fragment">आपातकालीन अनुभाग</string>
+        <string name="profile_fragment">प्रोफ़ाइल अनुभाग</string>
+        <string name="home_fragment">होम अनुभाग</string>
+
+        <string name="nearby_heroes">आसपास के रक्तदाता</string>
+        <string name="find_donors_nearby">अपने आसपास रक्तदाता खोजें</string>
+        <string name="donor_quote">हर बूंद महत्वपूर्ण है। हर रक्तदाता अनमोल है।</string>
+        <string name="search_donor_hint">रक्तदाता का नाम या रक्त समूह खोजें</string>
+        <string name="find_by_blood_group">रक्त समूह से खोजें</string>
+
+        <string name="blood_group_a_positive">A+</string>
+        <string name="blood_group_a_negative">A-</string>
+        <string name="blood_group_b_positive">B+</string>
+        <string name="blood_group_b_negative">B-</string>
+        <string name="blood_group_o_positive">O+</string>
+        <string name="blood_group_o_negative">O-</string>
+        <string name="blood_group_ab_positive">AB+</string>
+        <string name="blood_group_ab_negative">AB-</string>
+
+        <string name="available_donors_count">150</string>
+        <string name="available_donors">उपलब्ध रक्तदाता</string>
+        <string name="blood_groups_count">8</string>
+        <string name="blood_groups">रक्त समूह</string>
+
+        <string name="available">उपलब्ध</string>
+        <string name="sample_donor_name">राहुल शर्मा</string>
+        <string name="sample_blood_group">O+ रक्त समूह</string>
+        <string name="sample_city">नागपुर</string>
+        <string name="call">कॉल</string>
+        <string name="view">देखें</string>
+
+        <string name="rate_emojis">😊 😃 😐 😕 😞</string>
+        <string name="rate_experience">आपका अनुभव कैसा रहा?</string>
+        <string name="submit_rating">सबमिट करें</string>
+        <string name="rate_app">LIFE-LINK को रेट करें</string>
+        <string name="rate_help">आपकी प्रतिक्रिया हमें और अधिक जीवन बचाने में मदद करती है ❤️</string>
+
+        <string name="english">अंग्रेज़ी</string>
+        <string name="hindi">हिंदी</string>
+        <string name="marathi">मराठी</string>
+        <string name="urdu">उर्दू</string>
+        <string name="gujarati">गुजराती</string>
+        <string name="tamil">तमिल</string>
+
+        <string name="emergency_blood_request">आपातकालीन रक्त अनुरोध</string>
+        <string name="emergency_subtitle">आपातकाल के दौरान तुरंत रक्त का अनुरोध करें।</string>
+        <string name="blood_group_label">रक्त समूह</string>
+        <string name="hospital_name_hint">अस्पताल का नाम</string>
+        <string name="hospital_location_hint">अस्पताल का स्थान</string>
+        <string name="contact_number_hint">संपर्क नंबर</string>
+        <string name="send_emergency_request">आपातकालीन अनुरोध भेजें</string>
+
+        <string name="emergency_helpline">आपातकालीन हेल्पलाइन</string>
+        <string name="ambulance_number">📞 एम्बुलेंस : 108</string>
+        <string name="blood_bank_number">🚑 ब्लड बैंक : 104</string>
+
+    </resources>
